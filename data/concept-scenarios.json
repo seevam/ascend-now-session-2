@@ -1,0 +1,267 @@
+{
+  "version": "1.0",
+  "conceptDefinitions": {
+    "job": {
+      "name": "Job",
+      "emoji": "💼",
+      "definition": "A short-term way to earn money, often without long-term career development",
+      "examples": ["Cashier at a grocery store", "Summer camp counselor", "Babysitting"],
+      "keyTraits": ["Short-term", "Income-focused", "May not require specialized skills"]
+    },
+    "career": {
+      "name": "Career",
+      "emoji": "📈",
+      "definition": "A long-term professional path where your skills and experiences build on each other",
+      "examples": ["Software engineer", "Teacher", "Marketing manager"],
+      "keyTraits": ["Long-term", "Skill development", "Growth trajectory"]
+    },
+    "vocation": {
+      "name": "Vocation",
+      "emoji": "✨",
+      "definition": "Something you feel called or deeply drawn to do, often meaningful work",
+      "examples": ["Social worker", "Minister/Clergy", "Environmental activist"],
+      "keyTraits": ["Sense of calling", "Purpose-driven", "Meaningful contribution"]
+    },
+    "passion": {
+      "name": "Passion",
+      "emoji": "❤️",
+      "definition": "Something you love doing, which may or may not become your job",
+      "examples": ["Playing guitar", "Photography", "Cooking"],
+      "keyTraits": ["Intrinsic motivation", "Love for activity", "May or may not generate income"]
+    },
+    "hobby": {
+      "name": "Hobby",
+      "emoji": "🎨",
+      "definition": "An activity you enjoy doing for fun in your free time, without pressure",
+      "examples": ["Playing video games", "Collecting stamps", "Gardening"],
+      "keyTraits": ["For enjoyment", "No pressure", "Free time activity"]
+    }
+  },
+  "cards": [
+    {
+      "id": "card_001",
+      "title": "Teaching middle school math",
+      "description": "Educating students, creating lesson plans, grading assignments",
+      "correctCategory": "career",
+      "difficulty": "easy",
+      "explanation": "Teaching is a long-term professional path that requires education, licensing, and continuous skill development. Teachers build their expertise over years.",
+      "funFact": "Many teachers say their passion for helping students learn became their career!"
+    },
+    {
+      "id": "card_002",
+      "title": "Working as a lifeguard during summer",
+      "description": "Monitoring swimmers, enforcing pool rules, responding to emergencies",
+      "correctCategory": "job",
+      "difficulty": "easy",
+      "explanation": "Lifeguarding is typically a seasonal job that provides income but doesn't necessarily lead to long-term career development, unless you pursue aquatics professionally.",
+      "funFact": "Being a lifeguard is a common first job for teenagers!"
+    },
+    {
+      "id": "card_003",
+      "title": "Playing piano for personal enjoyment",
+      "description": "Practicing pieces, learning new songs, playing for relaxation",
+      "correctCategory": "hobby",
+      "difficulty": "easy",
+      "explanation": "Playing piano for personal enjoyment without professional aspirations is a hobby—something done for fun and fulfillment in free time.",
+      "funFact": "Many hobbies can later become passions or even careers!"
+    },
+    {
+      "id": "card_004",
+      "title": "Volunteering at an animal shelter",
+      "description": "Caring for animals, cleaning facilities, helping with adoptions",
+      "correctCategory": "vocation",
+      "difficulty": "medium",
+      "explanation": "While volunteering can be unpaid, if someone feels deeply called to animal welfare work and dedicates significant time to it, it reflects a vocation—a sense of purpose and calling.",
+      "funFact": "Many vocations start as volunteer work that reveals your true calling!"
+    },
+    {
+      "id": "card_005",
+      "title": "Photography for weddings and events",
+      "description": "Taking professional photos, editing images, building a client base",
+      "correctCategory": "passion",
+      "difficulty": "hard",
+      "explanation": "This could be a passion (love for photography) that has been monetized, but whether it's a career depends on if it's the primary long-term path. Many photographers do this part-time while maintaining another career.",
+      "funFact": "When a passion becomes your main income source, it often transitions to being called a career!"
+    },
+    {
+      "id": "card_006",
+      "title": "Streaming video games online",
+      "description": "Playing games, entertaining viewers, building an audience",
+      "correctCategory": "passion",
+      "difficulty": "hard",
+      "explanation": "For most people, streaming starts as a passion—something they love doing. It can become a job or career if it generates significant income, but for many it remains a beloved activity done for enjoyment.",
+      "funFact": "Top streamers turned their gaming passion into a full-time career!"
+    },
+    {
+      "id": "card_007",
+      "title": "Working retail during the holidays",
+      "description": "Helping customers, stocking shelves, running cash register",
+      "correctCategory": "job",
+      "difficulty": "easy",
+      "explanation": "Seasonal retail work is a short-term job focused on earning income during busy periods, without a long-term career development path.",
+      "funFact": "Retail jobs teach valuable customer service skills useful in any career!"
+    },
+    {
+      "id": "card_008",
+      "title": "Becoming a doctor",
+      "description": "Diagnosing illnesses, treating patients, years of medical training",
+      "correctCategory": "career",
+      "difficulty": "easy",
+      "explanation": "Medicine is a long-term professional career requiring extensive education, ongoing training, and skill development over decades.",
+      "funFact": "For many doctors, medicine is both a career AND a vocation!"
+    },
+    {
+      "id": "card_009",
+      "title": "Reading books before bed",
+      "description": "Enjoying novels, relaxing with fiction or non-fiction",
+      "correctCategory": "hobby",
+      "difficulty": "easy",
+      "explanation": "Reading for personal enjoyment is a classic hobby—something done for relaxation and fun in free time without any pressure or expectation.",
+      "funFact": "The average person who reads for fun reads about 12 books a year!"
+    },
+    {
+      "id": "card_010",
+      "title": "Working as a missionary overseas",
+      "description": "Serving communities, sharing faith, providing humanitarian aid",
+      "correctCategory": "vocation",
+      "difficulty": "medium",
+      "explanation": "Missionary work typically reflects a deep sense of calling and purpose. People pursue it because they feel drawn to serve, not primarily for income or career advancement.",
+      "funFact": "The word 'vocation' comes from Latin 'vocare' meaning 'to call'!"
+    },
+    {
+      "id": "card_011",
+      "title": "Cooking elaborate meals on weekends",
+      "description": "Trying new recipes, experimenting with flavors, feeding family",
+      "correctCategory": "passion",
+      "difficulty": "medium",
+      "explanation": "If you love cooking and it brings you joy, but it's not your profession, it's a passion. The intrinsic motivation and love for the activity defines it as a passion rather than just a hobby.",
+      "funFact": "Many successful chefs started by cooking as a passion before it became their career!"
+    },
+    {
+      "id": "card_012",
+      "title": "Software engineering at a tech company",
+      "description": "Writing code, building applications, collaborating with teams",
+      "correctCategory": "career",
+      "difficulty": "easy",
+      "explanation": "Software engineering is a long-term professional career with skill progression, continuous learning, and career advancement opportunities.",
+      "funFact": "Software engineering is one of the fastest-growing careers!"
+    },
+    {
+      "id": "card_013",
+      "title": "Delivering food for a gig app",
+      "description": "Picking up and delivering meals, flexible hours, quick money",
+      "correctCategory": "job",
+      "difficulty": "easy",
+      "explanation": "Gig delivery work is typically a short-term job for income. While some make it long-term, it generally doesn't involve skill development or career progression.",
+      "funFact": "The 'gig economy' has created flexible job opportunities for millions!"
+    },
+    {
+      "id": "card_014",
+      "title": "Collecting comic books",
+      "description": "Finding rare issues, organizing collection, reading for fun",
+      "correctCategory": "hobby",
+      "difficulty": "easy",
+      "explanation": "Collecting for personal enjoyment is a hobby—done for fun in free time without pressure or professional goals.",
+      "funFact": "Some comic book collections can become quite valuable over time!"
+    },
+    {
+      "id": "card_015",
+      "title": "Advocating for climate change action",
+      "description": "Organizing rallies, educating communities, pushing for policy change",
+      "correctCategory": "vocation",
+      "difficulty": "medium",
+      "explanation": "When someone dedicates themselves to a cause they deeply believe in, driven by purpose rather than profit, it's often a vocation.",
+      "funFact": "Many environmental activists say they can't imagine doing anything else!"
+    },
+    {
+      "id": "card_016",
+      "title": "Training for and running marathons",
+      "description": "Daily running practice, following training plans, racing competitively",
+      "correctCategory": "passion",
+      "difficulty": "medium",
+      "explanation": "If running brings deep personal fulfillment and you're intrinsically motivated to do it (not for a job), it's a passion. The dedication goes beyond casual hobby level.",
+      "funFact": "Many people say running becomes a passion that shapes their lifestyle!"
+    },
+    {
+      "id": "card_017",
+      "title": "Managing a marketing team",
+      "description": "Leading campaigns, developing strategy, managing budgets and staff",
+      "correctCategory": "career",
+      "difficulty": "easy",
+      "explanation": "Marketing management is a professional career with skill development, progression from entry to leadership roles, and long-term growth potential.",
+      "funFact": "Marketing careers have evolved significantly with digital media!"
+    },
+    {
+      "id": "card_018",
+      "title": "Tutoring students after school",
+      "description": "Helping with homework, explaining concepts, earning extra money",
+      "correctCategory": "job",
+      "difficulty": "medium",
+      "explanation": "Tutoring can be a job (short-term income), a career (professional tutor/teacher), or even a vocation (called to help students). Context matters, but casual after-school tutoring is typically a job.",
+      "funFact": "Tutoring is a popular flexible job for college students!"
+    },
+    {
+      "id": "card_019",
+      "title": "Gardening in your backyard",
+      "description": "Planting flowers, growing vegetables, relaxing outdoors",
+      "correctCategory": "hobby",
+      "difficulty": "easy",
+      "explanation": "Gardening for personal enjoyment and relaxation is a hobby—something done in free time for fun without pressure.",
+      "funFact": "Gardening is one of America's most popular hobbies!"
+    },
+    {
+      "id": "card_020",
+      "title": "Running a nonprofit for homeless youth",
+      "description": "Leading an organization, fundraising, providing direct support",
+      "correctCategory": "vocation",
+      "difficulty": "hard",
+      "explanation": "This is a vocation—work someone feels deeply called to do. While it's also a career (long-term professional path), the sense of mission and calling makes it a vocation. This is a nuanced distinction!",
+      "funFact": "Many nonprofit leaders say they couldn't imagine doing anything else!"
+    },
+    {
+      "id": "card_021",
+      "title": "Creating art and selling it online",
+      "description": "Painting, drawing, listing work on Etsy, building a following",
+      "correctCategory": "passion",
+      "difficulty": "hard",
+      "explanation": "This could be a passion (love for creating art) that generates some income, or a career if it's the main income source. The distinction depends on whether it's your primary professional path or a passion project.",
+      "funFact": "Many artists balance passion projects with other income sources!"
+    },
+    {
+      "id": "card_022",
+      "title": "Practicing medicine in underserved communities",
+      "description": "Treating patients, often for low pay, driven by mission to help",
+      "correctCategory": "vocation",
+      "difficulty": "hard",
+      "explanation": "While this is also a career (medicine), working in underserved areas often reflects a vocation—a calling to serve communities in need, driven by purpose over profit.",
+      "funFact": "Doctors in rural or underserved areas often report high job satisfaction!"
+    },
+    {
+      "id": "card_023",
+      "title": "Building financial models as an analyst",
+      "description": "Analyzing data, forecasting trends, advising business decisions",
+      "correctCategory": "career",
+      "difficulty": "easy",
+      "explanation": "Financial analysis is a professional career with skill progression, certifications, and long-term advancement opportunities.",
+      "funFact": "Financial analysts use both math skills and business intuition!"
+    },
+    {
+      "id": "card_024",
+      "title": "Walking dogs in the neighborhood",
+      "description": "Taking neighbors' dogs for walks, earning money on the side",
+      "correctCategory": "job",
+      "difficulty": "easy",
+      "explanation": "Dog walking for extra money is typically a job—short-term income without a long-term career development path, unless you build a professional pet care business.",
+      "funFact": "Some people have turned dog walking into thriving pet care businesses!"
+    },
+    {
+      "id": "card_025",
+      "title": "Playing guitar and writing songs",
+      "description": "Composing music, practicing techniques, performing for yourself",
+      "correctCategory": "passion",
+      "difficulty": "medium",
+      "explanation": "If you love creating music and it brings you deep personal fulfillment (but it's not your job), it's a passion. The intrinsic motivation and emotional investment distinguish it from a casual hobby.",
+      "funFact": "Many professional musicians started by writing songs as a passion!"
+    }
+  ]
+}

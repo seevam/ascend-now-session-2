@@ -1,0 +1,293 @@
+{
+  "version": "1.0",
+  "clusters": [
+    {
+      "id": "arts_av_communication",
+      "name": "Arts, A/V Technology & Communication",
+      "icon": "🎨",
+      "shortDescription": "Design, create, and share ideas through visual, audio, and written media.",
+      "fullDescription": "This cluster focuses on creating, designing, and communicating ideas through various media. Whether it's graphic design, video production, journalism, or advertising, careers help shape how information and entertainment reach the world. You'll work with creativity, technology, and communication skills.\n\nCareers range from traditional arts like graphic design to modern roles like UX design. Many positions blend artistic vision with technical skills.\n\nWork environments vary widely—from creative agencies and production studios to freelance remote work. Success requires building a strong portfolio and staying current with tools.",
+      "keywords": ["design", "media", "communication", "creative", "visual"],
+      "relatedInterests": ["arts_creativity", "communication_media"],
+      "sampleCareers": [
+        {"title": "UX/UI Designer", "description": "Create user-friendly digital interfaces", "educationRequired": "Bachelor's or bootcamp", "averageSalary": "$85,000 - $120,000", "dayInLife": "Research users, design prototypes, collaborate with developers"},
+        {"title": "Video Producer", "description": "Plan and create video content", "educationRequired": "Bachelor's in Film/Media", "averageSalary": "$55,000 - $85,000", "dayInLife": "Develop concepts, direct shoots, edit footage"},
+        {"title": "Graphic Designer", "description": "Create visual content for brands", "educationRequired": "Bachelor's in Design", "averageSalary": "$50,000 - $75,000", "dayInLife": "Meet clients, create designs, prepare files"}
+      ],
+      "workEnvironments": ["Creative agencies", "Studios", "Remote/Freelance", "Tech companies"],
+      "typicalSkills": ["Adobe Creative Suite", "Design principles", "Communication", "Project management"],
+      "educationPaths": ["Bachelor's in Design/Communications", "Bootcamps", "Portfolio building"],
+      "growthOutlook": "Growing, especially in digital media"
+    },
+    {
+      "id": "business_management",
+      "name": "Business Management & Administration",
+      "icon": "💼",
+      "shortDescription": "Organize, lead, and manage business operations and teams.",
+      "fullDescription": "This cluster involves planning, organizing, directing, and evaluating business functions. From project management to human resources, these careers keep organizations running smoothly. You'll develop leadership skills, strategic thinking, and business acumen.\n\nCareers include management consultants, operations managers, and business analysts. You'll work across industries helping companies improve efficiency and achieve goals.\n\nWork happens in corporate offices, consulting firms, and increasingly remote settings. Success requires strong communication, analytical thinking, and the ability to see the big picture.",
+      "keywords": ["management", "business", "operations", "leadership", "strategy"],
+      "relatedInterests": ["business_entrepreneurship", "leadership_management"],
+      "sampleCareers": [
+        {"title": "Project Manager", "description": "Lead teams to complete projects on time and budget", "educationRequired": "Bachelor's in Business", "averageSalary": "$75,000 - $110,000", "dayInLife": "Plan projects, coordinate teams, track progress, solve problems"},
+        {"title": "Business Analyst", "description": "Analyze data to improve business processes", "educationRequired": "Bachelor's in Business/Analytics", "averageSalary": "$70,000 - $95,000", "dayInLife": "Gather requirements, analyze data, create reports, recommend solutions"},
+        {"title": "HR Manager", "description": "Manage employee recruitment and development", "educationRequired": "Bachelor's in HR/Business", "averageSalary": "$65,000 - $95,000", "dayInLife": "Recruit staff, manage benefits, resolve conflicts, develop policies"}
+      ],
+      "workEnvironments": ["Corporate offices", "Consulting firms", "Remote work", "Nonprofits"],
+      "typicalSkills": ["Leadership", "Strategic planning", "Communication", "Data analysis", "Problem-solving"],
+      "educationPaths": ["Bachelor's in Business Administration", "MBA programs", "Professional certifications"],
+      "growthOutlook": "Steady growth across industries"
+    },
+    {
+      "id": "information_technology",
+      "name": "Information Technology",
+      "icon": "💻",
+      "shortDescription": "Build, maintain, and secure computer systems and software.",
+      "fullDescription": "IT careers involve designing, developing, and managing technology systems. From coding applications to protecting networks from cyber threats, these roles power the digital world. You'll solve complex technical problems and continuously learn new technologies.\n\nCareers include software developers, cybersecurity analysts, and cloud engineers. The field is constantly evolving with new tools and frameworks.\n\nWork happens in tech companies, IT departments, startups, and remotely. Success requires logical thinking, continuous learning, and often collaboration with non-technical teams.",
+      "keywords": ["technology", "software", "coding", "cybersecurity", "data"],
+      "relatedInterests": ["stem_technology"],
+      "sampleCareers": [
+        {"title": "Software Developer", "description": "Design and build software applications", "educationRequired": "Bachelor's in CS or bootcamp", "averageSalary": "$90,000 - $140,000", "dayInLife": "Write code, fix bugs, collaborate with team, review code"},
+        {"title": "Cybersecurity Analyst", "description": "Protect systems from security threats", "educationRequired": "Bachelor's in IT/Cybersecurity", "averageSalary": "$80,000 - $120,000", "dayInLife": "Monitor threats, implement security, respond to incidents"},
+        {"title": "Data Scientist", "description": "Analyze data to drive business decisions", "educationRequired": "Bachelor's/Master's in Data Science", "averageSalary": "$95,000 - $150,000", "dayInLife": "Clean data, build models, create visualizations, present insights"}
+      ],
+      "workEnvironments": ["Tech companies", "IT departments", "Startups", "Remote work"],
+      "typicalSkills": ["Programming", "Problem-solving", "Cloud platforms", "Database management", "Security"],
+      "educationPaths": ["Bachelor's in Computer Science", "Coding bootcamps", "Self-taught + certifications"],
+      "growthOutlook": "Very fast growth, high demand"
+    },
+    {
+      "id": "health_science",
+      "name": "Health Science",
+      "icon": "❤️",
+      "shortDescription": "Provide healthcare services and improve human health.",
+      "fullDescription": "Health science careers focus on diagnosing, treating, and preventing illness. From doctors and nurses to medical researchers, these roles directly impact people's wellbeing. You'll combine scientific knowledge with compassion and patient care.\n\nCareers range from direct patient care to research and healthcare administration. The field offers specializations in everything from surgery to mental health.\n\nWork environments include hospitals, clinics, research labs, and community health centers. Success requires strong science skills, empathy, and the ability to handle stress.",
+      "keywords": ["healthcare", "medical", "nursing", "wellness", "patient care"],
+      "relatedInterests": ["health_wellness", "stem_technology"],
+      "sampleCareers": [
+        {"title": "Registered Nurse", "description": "Provide direct patient care and health education", "educationRequired": "Associate's or Bachelor's in Nursing", "averageSalary": "$70,000 - $95,000", "dayInLife": "Assess patients, administer medications, coordinate care, educate families"},
+        {"title": "Physical Therapist", "description": "Help patients recover mobility and manage pain", "educationRequired": "Doctoral degree in PT", "averageSalary": "$80,000 - $100,000", "dayInLife": "Evaluate patients, create treatment plans, guide exercises"},
+        {"title": "Medical Laboratory Technician", "description": "Analyze samples to help diagnose diseases", "educationRequired": "Associate's degree", "averageSalary": "$50,000 - $70,000", "dayInLife": "Run lab tests, analyze results, maintain equipment"}
+      ],
+      "workEnvironments": ["Hospitals", "Clinics", "Research labs", "Home health"],
+      "typicalSkills": ["Medical knowledge", "Patient care", "Attention to detail", "Communication", "Compassion"],
+      "educationPaths": ["Nursing programs", "Medical school", "Allied health degrees", "Clinical training"],
+      "growthOutlook": "Very fast growth due to aging population"
+    },
+    {
+      "id": "stem",
+      "name": "Science, Technology, Engineering & Mathematics",
+      "icon": "🔬",
+      "shortDescription": "Solve problems using scientific and mathematical principles.",
+      "fullDescription": "STEM careers involve using science and math to understand the world and solve problems. Engineers design solutions, scientists conduct research, and mathematicians model complex systems. You'll apply analytical thinking to real-world challenges.\n\nCareers span from aerospace engineering to environmental science. Many roles involve research, experimentation, and innovation.\n\nWork happens in labs, engineering firms, research institutions, and field locations. Success requires strong analytical skills, curiosity, and persistence.",
+      "keywords": ["science", "engineering", "research", "mathematics", "innovation"],
+      "relatedInterests": ["stem_technology", "environment_nature"],
+      "sampleCareers": [
+        {"title": "Mechanical Engineer", "description": "Design and test mechanical systems", "educationRequired": "Bachelor's in Engineering", "averageSalary": "$80,000 - $110,000", "dayInLife": "Create designs, run simulations, test prototypes, refine solutions"},
+        {"title": "Environmental Scientist", "description": "Study environmental problems and solutions", "educationRequired": "Bachelor's in Environmental Science", "averageSalary": "$65,000 - $90,000", "dayInLife": "Collect samples, analyze data, write reports, advise on policy"},
+        {"title": "Chemist", "description": "Research and develop chemical products", "educationRequired": "Bachelor's in Chemistry", "averageSalary": "$70,000 - $95,000", "dayInLife": "Conduct experiments, analyze compounds, document results"}
+      ],
+      "workEnvironments": ["Research labs", "Engineering firms", "Universities", "Field work"],
+      "typicalSkills": ["Scientific method", "Mathematics", "Data analysis", "Technical writing", "Problem-solving"],
+      "educationPaths": ["Bachelor's in STEM field", "Advanced degrees for research", "Professional engineering licenses"],
+      "growthOutlook": "Strong growth in most STEM fields"
+    },
+    {
+      "id": "education_training",
+      "name": "Education & Training",
+      "icon": "🎓",
+      "shortDescription": "Teach and develop others through education and training.",
+      "fullDescription": "Education careers focus on teaching knowledge and skills to others. From elementary teachers to corporate trainers, these roles shape minds and develop talents. You'll create lessons, assess learning, and inspire growth.\n\nCareers include classroom teachers, instructional designers, and training specialists. You might work with children, adults, or specialized populations.\n\nWork settings range from schools and universities to corporate training centers and online platforms. Success requires patience, communication skills, and passion for helping others learn.",
+      "keywords": ["teaching", "education", "training", "instruction", "learning"],
+      "relatedInterests": ["social_impact", "leadership_management"],
+      "sampleCareers": [
+        {"title": "Elementary Teacher", "description": "Teach core subjects to young students", "educationRequired": "Bachelor's + teaching credential", "averageSalary": "$50,000 - $70,000", "dayInLife": "Plan lessons, teach classes, assess students, meet with parents"},
+        {"title": "Instructional Designer", "description": "Create training materials and courses", "educationRequired": "Bachelor's in Education/ID", "averageSalary": "$60,000 - $85,000", "dayInLife": "Design courses, create content, implement technology, evaluate effectiveness"},
+        {"title": "School Counselor", "description": "Guide students in academic and personal development", "educationRequired": "Master's in Counseling", "averageSalary": "$55,000 - $75,000", "dayInLife": "Meet with students, provide guidance, coordinate resources"}
+      ],
+      "workEnvironments": ["Schools", "Universities", "Corporate training", "Online education"],
+      "typicalSkills": ["Communication", "Curriculum development", "Classroom management", "Assessment", "Patience"],
+      "educationPaths": ["Bachelor's + credential", "Master's in Education", "Subject-specific training"],
+      "growthOutlook": "Steady demand, especially special education"
+    },
+    {
+      "id": "finance",
+      "name": "Finance",
+      "icon": "💰",
+      "shortDescription": "Manage money, investments, and financial planning.",
+      "fullDescription": "Finance careers involve managing money for individuals, companies, or investments. From financial planning to investment banking, these roles help others make smart money decisions. You'll analyze numbers, assess risk, and develop financial strategies.\n\nCareers include financial analysts, accountants, and investment advisors. You'll work with budgets, investments, and financial regulations.\n\nWork happens in banks, investment firms, accounting offices, and corporate finance departments. Success requires strong math skills, attention to detail, and understanding of markets.",
+      "keywords": ["money", "investing", "accounting", "banking", "financial planning"],
+      "relatedInterests": ["business_entrepreneurship", "stem_technology"],
+      "sampleCareers": [
+        {"title": "Financial Analyst", "description": "Analyze financial data to guide decisions", "educationRequired": "Bachelor's in Finance", "averageSalary": "$70,000 - $95,000", "dayInLife": "Review financial statements, create models, present recommendations"},
+        {"title": "Accountant", "description": "Prepare and examine financial records", "educationRequired": "Bachelor's in Accounting + CPA", "averageSalary": "$60,000 - $85,000", "dayInLife": "Record transactions, prepare statements, file taxes, ensure compliance"},
+        {"title": "Financial Advisor", "description": "Help clients plan their financial future", "educationRequired": "Bachelor's + licenses", "averageSalary": "$65,000 - $120,000", "dayInLife": "Meet clients, assess goals, recommend investments, monitor portfolios"}
+      ],
+      "workEnvironments": ["Banks", "Investment firms", "Accounting firms", "Corporate offices"],
+      "typicalSkills": ["Financial analysis", "Excel", "Accounting principles", "Communication", "Ethical judgment"],
+      "educationPaths": ["Bachelor's in Finance/Accounting", "CPA or CFP certifications", "MBA for advancement"],
+      "growthOutlook": "Steady growth, competitive field"
+    },
+    {
+      "id": "marketing",
+      "name": "Marketing",
+      "icon": "📈",
+      "shortDescription": "Promote products and brands to connect with customers.",
+      "fullDescription": "Marketing careers focus on understanding customers and promoting products or services. From market research to digital campaigns, these roles help businesses reach their audience. You'll combine creativity with data analysis.\n\nCareers include marketing managers, content creators, and brand strategists. The field has evolved significantly with digital and social media.\n\nWork environments include agencies, corporations, startups, and remote positions. Success requires creativity, analytical thinking, and understanding consumer behavior.",
+      "keywords": ["advertising", "branding", "digital marketing", "market research", "campaigns"],
+      "relatedInterests": ["business_entrepreneurship", "communication_media"],
+      "sampleCareers": [
+        {"title": "Digital Marketing Manager", "description": "Plan and execute online marketing campaigns", "educationRequired": "Bachelor's in Marketing", "averageSalary": "$65,000 - $95,000", "dayInLife": "Develop strategies, manage campaigns, analyze metrics, optimize performance"},
+        {"title": "Content Marketing Specialist", "description": "Create content that attracts customers", "educationRequired": "Bachelor's in Marketing/Communications", "averageSalary": "$55,000 - $80,000", "dayInLife": "Write content, manage editorial calendar, optimize for SEO"},
+        {"title": "Market Research Analyst", "description": "Study market conditions and consumer preferences", "educationRequired": "Bachelor's in Marketing/Statistics", "averageSalary": "$60,000 - $85,000", "dayInLife": "Conduct surveys, analyze data, present findings, forecast trends"}
+      ],
+      "workEnvironments": ["Marketing agencies", "Corporate marketing teams", "Startups", "Remote"],
+      "typicalSkills": ["Digital marketing", "Analytics", "Creativity", "Communication", "SEO/SEM"],
+      "educationPaths": ["Bachelor's in Marketing", "Digital marketing certifications", "Data analytics skills"],
+      "growthOutlook": "Growing, especially in digital marketing"
+    },
+    {
+      "id": "law_safety",
+      "name": "Law, Public Safety & Security",
+      "icon": "⚖️",
+      "shortDescription": "Protect people, enforce laws, and ensure justice.",
+      "fullDescription": "This cluster focuses on maintaining public safety and upholding the law. From police officers to lawyers, these careers protect communities and ensure justice. You'll work with legal systems, emergency response, and security protocols.\n\nCareers include law enforcement, legal professionals, and emergency responders. Many roles involve high-stakes decision-making.\n\nWork happens in courts, police stations, law firms, and in the field. Success requires integrity, quick thinking, and commitment to service.",
+      "keywords": ["law", "justice", "safety", "police", "legal", "security"],
+      "relatedInterests": ["social_impact", "leadership_management"],
+      "sampleCareers": [
+        {"title": "Lawyer", "description": "Represent clients in legal matters", "educationRequired": "Law degree + bar exam", "averageSalary": "$90,000 - $160,000", "dayInLife": "Research cases, draft documents, represent clients, negotiate settlements"},
+        {"title": "Police Officer", "description": "Protect communities and enforce laws", "educationRequired": "High school + academy training", "averageSalary": "$55,000 - $80,000", "dayInLife": "Patrol areas, respond to calls, investigate crimes, write reports"},
+        {"title": "Paralegal", "description": "Assist lawyers with legal work", "educationRequired": "Associate's or certificate", "averageSalary": "$45,000 - $65,000", "dayInLife": "Research laws, draft documents, organize case files, interview clients"}
+      ],
+      "workEnvironments": ["Law firms", "Courts", "Police departments", "Government agencies"],
+      "typicalSkills": ["Legal knowledge", "Critical thinking", "Communication", "Ethics", "Decision-making"],
+      "educationPaths": ["Law school for attorneys", "Police academy", "Paralegal programs", "Criminal justice degrees"],
+      "growthOutlook": "Steady demand in most areas"
+    },
+    {
+      "id": "human_services",
+      "name": "Human Services",
+      "icon": "🤝",
+      "shortDescription": "Help people improve their lives and wellbeing.",
+      "fullDescription": "Human services careers focus on helping individuals and families meet their needs. From social workers to counselors, these roles support people through challenges. You'll provide direct services, advocacy, and community support.\n\nCareers include social workers, counselors, and community health workers. You'll work with diverse populations facing various challenges.\n\nWork settings include nonprofits, government agencies, schools, and community centers. Success requires empathy, resilience, and strong interpersonal skills.",
+      "keywords": ["social work", "counseling", "community", "helping", "advocacy"],
+      "relatedInterests": ["social_impact", "health_wellness"],
+      "sampleCareers": [
+        {"title": "Social Worker", "description": "Help people cope with challenges in their lives", "educationRequired": "Bachelor's or Master's in Social Work", "averageSalary": "$50,000 - $70,000", "dayInLife": "Meet with clients, assess needs, connect to resources, provide counseling"},
+        {"title": "Mental Health Counselor", "description": "Provide therapy and support for mental health", "educationRequired": "Master's in Counseling + license", "averageSalary": "$45,000 - $65,000", "dayInLife": "Conduct therapy sessions, create treatment plans, document progress"},
+        {"title": "Community Health Worker", "description": "Connect communities to health resources", "educationRequired": "High school + training", "averageSalary": "$35,000 - $50,000", "dayInLife": "Visit homes, educate about health, connect to services, advocate"}
+      ],
+      "workEnvironments": ["Nonprofits", "Government agencies", "Schools", "Community centers"],
+      "typicalSkills": ["Empathy", "Active listening", "Crisis management", "Cultural competence", "Advocacy"],
+      "educationPaths": ["Bachelor's/Master's in Social Work", "Counseling degrees", "Certifications"],
+      "growthOutlook": "Fast growth due to increasing need"
+    },
+    {
+      "id": "hospitality_tourism",
+      "name": "Hospitality & Tourism",
+      "icon": "🏨",
+      "shortDescription": "Provide services for travelers and guests.",
+      "fullDescription": "Hospitality careers focus on serving guests and creating positive experiences. From hotels to restaurants to travel planning, these roles ensure customer satisfaction. You'll manage services, coordinate events, and solve problems.\n\nCareers include hotel managers, event planners, and tourism directors. The industry offers diverse opportunities across food service, lodging, and travel.\n\nWork happens in hotels, restaurants, resorts, and travel agencies. Success requires excellent customer service, multitasking, and grace under pressure.",
+      "keywords": ["hotel", "restaurant", "tourism", "travel", "customer service", "events"],
+      "relatedInterests": ["business_entrepreneurship", "social_impact"],
+      "sampleCareers": [
+        {"title": "Hotel Manager", "description": "Oversee hotel operations and guest services", "educationRequired": "Bachelor's in Hospitality", "averageSalary": "$55,000 - $85,000", "dayInLife": "Manage staff, ensure guest satisfaction, oversee operations, handle issues"},
+        {"title": "Event Planner", "description": "Coordinate and manage events", "educationRequired": "Bachelor's in Event Management", "averageSalary": "$45,000 - $70,000", "dayInLife": "Meet with clients, plan logistics, coordinate vendors, manage events"},
+        {"title": "Restaurant Manager", "description": "Run restaurant operations", "educationRequired": "Associate's or experience", "averageSalary": "$45,000 - $65,000", "dayInLife": "Manage staff, ensure food quality, handle customer issues, control costs"}
+      ],
+      "workEnvironments": ["Hotels", "Restaurants", "Event venues", "Travel companies"],
+      "typicalSkills": ["Customer service", "Management", "Problem-solving", "Communication", "Organization"],
+      "educationPaths": ["Bachelor's in Hospitality", "Culinary school", "On-the-job training"],
+      "growthOutlook": "Recovering and growing post-pandemic"
+    },
+    {
+      "id": "government_public",
+      "name": "Government & Public Administration",
+      "icon": "🏛️",
+      "shortDescription": "Serve the public through government and policy work.",
+      "fullDescription": "Government careers involve serving the public through various agencies and programs. From policy analysis to public service delivery, these roles keep society functioning. You'll work on regulations, programs, and services that benefit communities.\n\nCareers include policy analysts, program managers, and administrative specialists. Work spans local, state, and federal levels.\n\nSettings include government offices, field locations, and increasingly remote work. Success requires understanding of government processes, communication skills, and commitment to public service.",
+      "keywords": ["government", "policy", "public service", "administration", "civic"],
+      "relatedInterests": ["social_impact", "leadership_management"],
+      "sampleCareers": [
+        {"title": "Policy Analyst", "description": "Research and develop public policies", "educationRequired": "Bachelor's/Master's in Public Policy", "averageSalary": "$60,000 - $90,000", "dayInLife": "Research issues, analyze data, write reports, make recommendations"},
+        {"title": "City Planner", "description": "Plan community development and land use", "educationRequired": "Master's in Urban Planning", "averageSalary": "$65,000 - $90,000", "dayInLife": "Review proposals, create plans, engage community, work with officials"},
+        {"title": "Administrative Officer", "description": "Manage government program operations", "educationRequired": "Bachelor's in Public Admin", "averageSalary": "$55,000 - $80,000", "dayInLife": "Oversee programs, manage budgets, coordinate staff, ensure compliance"}
+      ],
+      "workEnvironments": ["Government offices", "City halls", "Federal agencies", "Field work"],
+      "typicalSkills": ["Policy analysis", "Public speaking", "Writing", "Project management", "Civic knowledge"],
+      "educationPaths": ["Bachelor's in Public Administration/Policy", "Master's in Public Policy", "Civil service exams"],
+      "growthOutlook": "Stable with steady openings"
+    },
+    {
+      "id": "manufacturing",
+      "name": "Manufacturing",
+      "icon": "🏭",
+      "shortDescription": "Design and produce physical products at scale.",
+      "fullDescription": "Manufacturing careers involve creating products from raw materials. From production planning to quality control, these roles ensure efficient production. You'll work with machinery, processes, and teams to make goods.\n\nCareers include production managers, quality engineers, and industrial technicians. Modern manufacturing increasingly uses automation and technology.\n\nWork happens in factories, production facilities, and manufacturing plants. Success requires technical skills, attention to detail, and understanding of production systems.",
+      "keywords": ["production", "factory", "quality control", "assembly", "operations"],
+      "relatedInterests": ["stem_technology", "business_entrepreneurship"],
+      "sampleCareers": [
+        {"title": "Manufacturing Engineer", "description": "Improve production processes and efficiency", "educationRequired": "Bachelor's in Engineering", "averageSalary": "$70,000 - $95,000", "dayInLife": "Analyze processes, identify improvements, implement changes, solve problems"},
+        {"title": "Quality Control Inspector", "description": "Ensure products meet quality standards", "educationRequired": "High school + training", "averageSalary": "$40,000 - $60,000", "dayInLife": "Inspect products, test samples, document issues, report findings"},
+        {"title": "Production Manager", "description": "Oversee manufacturing operations", "educationRequired": "Bachelor's in Business/Engineering", "averageSalary": "$80,000 - $110,000", "dayInLife": "Plan production, manage teams, ensure safety, meet targets"}
+      ],
+      "workEnvironments": ["Factories", "Production plants", "Manufacturing facilities"],
+      "typicalSkills": ["Technical knowledge", "Process improvement", "Quality control", "Safety protocols", "Leadership"],
+      "educationPaths": ["Engineering degrees", "Technical training", "On-the-job experience"],
+      "growthOutlook": "Moderate growth with automation"
+    },
+    {
+      "id": "transportation",
+      "name": "Transportation & Logistics",
+      "icon": "🚗",
+      "shortDescription": "Move people and goods efficiently across locations.",
+      "fullDescription": "Transportation careers focus on moving people and products. From logistics planning to vehicle operation, these roles keep the world connected. You'll coordinate shipments, manage supply chains, or operate vehicles.\n\nCareers include logistics coordinators, pilots, and supply chain analysts. The field is evolving with technology and sustainability.\n\nWork settings vary from offices to vehicles to warehouses. Success requires organization, problem-solving, and often technical certifications.",
+      "keywords": ["logistics", "shipping", "supply chain", "transportation", "delivery"],
+      "relatedInterests": ["business_entrepreneurship", "stem_technology"],
+      "sampleCareers": [
+        {"title": "Logistics Coordinator", "description": "Manage shipment and delivery operations", "educationRequired": "Bachelor's in Logistics", "averageSalary": "$50,000 - $70,000", "dayInLife": "Coordinate shipments, track deliveries, solve issues, optimize routes"},
+        {"title": "Supply Chain Analyst", "description": "Analyze and improve supply chain efficiency", "educationRequired": "Bachelor's in Supply Chain/Business", "averageSalary": "$60,000 - $85,000", "dayInLife": "Analyze data, identify improvements, forecast demand, reduce costs"},
+        {"title": "Commercial Pilot", "description": "Operate aircraft for passengers or cargo", "educationRequired": "Flight school + licenses", "averageSalary": "$80,000 - $150,000", "dayInLife": "Plan flights, operate aircraft, communicate with control, ensure safety"}
+      ],
+      "workEnvironments": ["Logistics companies", "Warehouses", "Transportation hubs", "Vehicles"],
+      "typicalSkills": ["Logistics planning", "Data analysis", "Problem-solving", "Certifications", "Technology"],
+      "educationPaths": ["Bachelor's in Logistics/Supply Chain", "Commercial licenses", "Technical training"],
+      "growthOutlook": "Growing with e-commerce expansion"
+    },
+    {
+      "id": "agriculture",
+      "name": "Agriculture, Food & Natural Resources",
+      "icon": "🌾",
+      "shortDescription": "Produce food and manage natural resources sustainably.",
+      "fullDescription": "Agriculture careers involve producing food, fiber, and managing natural resources. From farming to food science, these roles feed the world and protect the environment. You'll work with plants, animals, or ecosystems.\n\nCareers include farmers, food scientists, and environmental conservationists. Modern agriculture increasingly uses technology and sustainable practices.\n\nWork happens on farms, in labs, outdoors, and in food processing facilities. Success requires scientific knowledge, physical stamina, and environmental awareness.",
+      "keywords": ["farming", "food", "agriculture", "environment", "conservation"],
+      "relatedInterests": ["environment_nature", "stem_technology"],
+      "sampleCareers": [
+        {"title": "Agricultural Scientist", "description": "Research ways to improve crop production", "educationRequired": "Bachelor's/Master's in Agriculture", "averageSalary": "$60,000 - $85,000", "dayInLife": "Conduct research, test methods, analyze results, advise farmers"},
+        {"title": "Food Scientist", "description": "Develop and test food products", "educationRequired": "Bachelor's in Food Science", "averageSalary": "$55,000 - $80,000", "dayInLife": "Create formulas, test products, ensure safety, improve processes"},
+        {"title": "Conservation Scientist", "description": "Manage and protect natural resources", "educationRequired": "Bachelor's in Environmental Science", "averageSalary": "$60,000 - $85,000", "dayInLife": "Monitor land, develop plans, work with landowners, protect habitats"}
+      ],
+      "workEnvironments": ["Farms", "Research labs", "Food processing plants", "Outdoors"],
+      "typicalSkills": ["Scientific knowledge", "Data analysis", "Environmental awareness", "Problem-solving"],
+      "educationPaths": ["Bachelor's in Agriculture/Environmental Science", "Farming experience", "Research degrees"],
+      "growthOutlook": "Steady with focus on sustainability"
+    },
+    {
+      "id": "architecture_construction",
+      "name": "Architecture & Construction",
+      "icon": "🏗️",
+      "shortDescription": "Design and build structures and infrastructure.",
+      "fullDescription": "Architecture and construction careers involve designing and building structures. From architects who create designs to construction workers who build them, these roles shape our physical world. You'll combine creativity with technical skills.\n\nCareers include architects, civil engineers, and construction managers. Projects range from homes to skyscrapers to infrastructure.\n\nWork happens in offices, on construction sites, and in the field. Success requires spatial thinking, technical knowledge, and project management skills.",
+      "keywords": ["architecture", "construction", "building", "design", "engineering"],
+      "relatedInterests": ["arts_creativity", "stem_technology"],
+      "sampleCareers": [
+        {"title": "Architect", "description": "Design buildings and structures", "educationRequired": "Professional degree + license", "averageSalary": "$75,000 - $110,000", "dayInLife": "Meet clients, create designs, develop plans, coordinate with engineers"},
+        {"title": "Construction Manager", "description": "Oversee building projects", "educationRequired": "Bachelor's in Construction Management", "averageSalary": "$80,000 - $120,000", "dayInLife": "Plan projects, manage teams, ensure safety, control budgets"},
+        {"title": "Civil Engineer", "description": "Design infrastructure like roads and bridges", "educationRequired": "Bachelor's in Civil Engineering", "averageSalary": "$75,000 - $105,000", "dayInLife": "Design structures, review plans, supervise construction, ensure safety"}
+      ],
+      "workEnvironments": ["Architecture firms", "Construction sites", "Engineering companies", "Government"],
+      "typicalSkills": ["Design software", "Technical drawing", "Project management", "Building codes", "Problem-solving"],
+      "educationPaths": ["Architecture degree + internship + exam", "Engineering degrees", "Construction management"],
+      "growthOutlook": "Steady growth with infrastructure needs"
+    }
+  ]
+}
