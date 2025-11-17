@@ -1,0 +1,327 @@
+{
+  "version": "1.0",
+  "scenarios": [
+    {
+      "id": "scenario_01",
+      "situation": "Your team is facing a tight deadline, and there's disagreement about the approach to finish on time.",
+      "responses": [
+        {
+          "label": "A) Take charge and make a decisive call to keep moving forward",
+          "description": "Focus on getting results quickly",
+          "alignedTrait": "dominance",
+          "feedback": {
+            "high": "This aligns perfectly with your high dominance! You naturally take charge in pressure situations and make quick decisions to drive results.",
+            "moderate": "This somewhat aligns with your moderate dominance. You can take charge when needed, though you might also consider more collaborative approaches.",
+            "low": "This approach requires high dominance. With your lower D score, you might prefer a more collaborative decision-making process that builds team consensus."
+          }
+        },
+        {
+          "label": "B) Bring the team together to discuss concerns and build consensus",
+          "description": "Ensure everyone feels heard and motivated",
+          "alignedTrait": "influence",
+          "feedback": {
+            "high": "Great choice for your high influence! You value team harmony and ensuring everyone is on board before moving forward.",
+            "moderate": "This fits your moderate influence. You appreciate collaboration while also being able to move forward independently when needed.",
+            "low": "This collaborative approach may feel draining if you have lower influence and prefer working more independently or with less group discussion."
+          }
+        },
+        {
+          "label": "C) Suggest a structured plan with clear roles to reduce conflict",
+          "description": "Create stability through organization",
+          "alignedTrait": "steadiness",
+          "feedback": {
+            "high": "This aligns with your high steadiness! You naturally want to reduce conflict and create a stable, organized approach.",
+            "moderate": "This resonates with your moderate steadiness. You appreciate structure but can also handle some ambiguity and fast-paced change.",
+            "low": "With lower steadiness, you might actually prefer a more flexible, fast-moving approach rather than detailed planning and structure."
+          }
+        },
+        {
+          "label": "D) Analyze all options thoroughly before deciding on the best path",
+          "description": "Ensure quality through careful evaluation",
+          "alignedTrait": "conscientiousness",
+          "feedback": {
+            "high": "Perfect for your high conscientiousness! You want to ensure the decision is well-thought-out and quality-focused.",
+            "moderate": "This partially aligns with your moderate conscientiousness. You value quality but can also make quicker decisions when needed.",
+            "low": "This detailed analysis approach may feel slower than you prefer if you have lower conscientiousness and like to move quickly with less analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "scenario_02",
+      "situation": "You're assigned to a new project with unclear objectives and changing requirements.",
+      "responses": [
+        {
+          "label": "A) Jump in and start making progress, figuring it out as you go",
+          "description": "Take action immediately despite ambiguity",
+          "alignedTrait": "dominance",
+          "feedback": {
+            "high": "This matches your high dominance perfectly! You're comfortable with ambiguity and prefer action over waiting for perfect information.",
+            "moderate": "This somewhat fits your moderate dominance. You can handle some ambiguity but might also appreciate having clearer direction.",
+            "low": "With lower dominance, you might find this approach stressful and prefer to have clearer expectations before diving in."
+          }
+        },
+        {
+          "label": "B) Connect with stakeholders to understand their vision and build relationships",
+          "description": "Use social skills to clarify through conversation",
+          "alignedTrait": "influence",
+          "feedback": {
+            "high": "Excellent choice for your high influence! You naturally use relationships and communication to navigate unclear situations.",
+            "moderate": "This fits your moderate influence. You're comfortable building relationships while also working independently when needed.",
+            "low": "With lower influence, you might prefer more formal, written requirements rather than extensive stakeholder conversations."
+          }
+        },
+        {
+          "label": "C) Request more clarity and wait for better-defined expectations",
+          "description": "Seek stability before proceeding",
+          "alignedTrait": "steadiness",
+          "feedback": {
+            "high": "This aligns with your high steadiness! You need clear expectations and stability to feel comfortable moving forward.",
+            "moderate": "This partially fits your moderate steadiness. You appreciate clarity but can also adapt to some ambiguity.",
+            "low": "With lower steadiness, you're likely comfortable with ambiguity and changing requirements, so waiting for clarity might feel unnecessarily slow."
+          }
+        },
+        {
+          "label": "D) Create a detailed plan with assumptions documented",
+          "description": "Bring structure through systematic analysis",
+          "alignedTrait": "conscientiousness",
+          "feedback": {
+            "high": "Perfect for your high conscientiousness! You manage ambiguity by creating structure, documentation, and systematic approaches.",
+            "moderate": "This fits your moderate conscientiousness. You value some structure and planning without being overly rigid.",
+            "low": "With lower conscientiousness, extensive planning and documentation might feel like it slows you down unnecessarily."
+          }
+        }
+      ]
+    },
+    {
+      "id": "scenario_03",
+      "situation": "A colleague approaches you with a problem they're struggling with at work.",
+      "responses": [
+        {
+          "label": "A) Give them direct advice on what to do to solve it quickly",
+          "description": "Provide decisive solutions and action steps",
+          "alignedTrait": "dominance",
+          "feedback": {
+            "high": "This fits your high dominance! You naturally give direct, actionable advice focused on solving problems efficiently.",
+            "moderate": "This somewhat aligns with your moderate dominance. You can offer direct advice but might also take time to listen and collaborate.",
+            "low": "With lower dominance, you might prefer to support them more gently and collaboratively rather than giving direct instructions."
+          }
+        },
+        {
+          "label": "B) Listen empathetically and encourage them to share their feelings",
+          "description": "Focus on emotional support and connection",
+          "alignedTrait": "influence",
+          "feedback": {
+            "high": "Perfect for your high influence! You naturally provide emotional support and build connection through empathetic listening.",
+            "moderate": "This fits your moderate influence. You're comfortable providing emotional support while also offering practical suggestions.",
+            "low": "With lower influence, you might prefer to focus more on practical solutions than emotional support and lengthy conversations."
+          }
+        },
+        {
+          "label": "C) Offer consistent support and reassure them they'll get through it",
+          "description": "Provide stability and patience",
+          "alignedTrait": "steadiness",
+          "feedback": {
+            "high": "This aligns with your high steadiness! You naturally offer patient, consistent support and help others feel stable and secure.",
+            "moderate": "This fits your moderate steadiness. You can provide support and patience while also encouraging action when appropriate.",
+            "low": "With lower steadiness, you might be more inclined to push for quick action rather than extended reassurance and support."
+          }
+        },
+        {
+          "label": "D) Help them analyze the situation systematically to find the root cause",
+          "description": "Apply logical analysis to the problem",
+          "alignedTrait": "conscientiousness",
+          "feedback": {
+            "high": "Great fit for your high conscientiousness! You naturally approach problems analytically and systematically to find quality solutions.",
+            "moderate": "This aligns with your moderate conscientiousness. You value analysis but can also offer quick, practical suggestions.",
+            "low": "With lower conscientiousness, you might prefer giving quick, intuitive advice rather than detailed analytical problem-solving."
+          }
+        }
+      ]
+    },
+    {
+      "id": "scenario_04",
+      "situation": "Your manager asks you to present your work to senior leadership tomorrow.",
+      "responses": [
+        {
+          "label": "A) Feel confident and ready - you'll present what you have decisively",
+          "description": "Embrace the challenge with confidence",
+          "alignedTrait": "dominance",
+          "feedback": {
+            "high": "This matches your high dominance! You're comfortable with high-pressure situations and confident presenting to senior leaders.",
+            "moderate": "This somewhat fits your moderate dominance. You can handle the pressure but might feel some stress about the short notice.",
+            "low": "With lower dominance, you might find this stressful and prefer more time to prepare and collaborate with others first."
+          }
+        },
+        {
+          "label": "B) Focus on making it engaging and building rapport with the audience",
+          "description": "Prioritize connection and enthusiasm",
+          "alignedTrait": "influence",
+          "feedback": {
+            "high": "Perfect for your high influence! You naturally focus on engaging your audience and building positive connections.",
+            "moderate": "This fits your moderate influence. You can engage audiences while also focusing on content and substance.",
+            "low": "With lower influence, you might prefer to focus more on content and facts rather than audience engagement and rapport-building."
+          }
+        },
+        {
+          "label": "C) Feel nervous and wish you had more time to prepare",
+          "description": "Prefer gradual preparation over quick turnaround",
+          "alignedTrait": "steadiness",
+          "feedback": {
+            "high": "This aligns with your high steadiness! You prefer having ample time to prepare and find quick turnarounds stressful.",
+            "moderate": "This somewhat fits your moderate steadiness. You appreciate preparation time but can also adapt to short notice when needed.",
+            "low": "With lower steadiness, you're likely comfortable with quick turnarounds and don't necessarily need extensive preparation time."
+          }
+        },
+        {
+          "label": "D) Stay up late perfecting every slide and rehearsing thoroughly",
+          "description": "Ensure quality through meticulous preparation",
+          "alignedTrait": "conscientiousness",
+          "feedback": {
+            "high": "Great fit for your high conscientiousness! You want everything to be perfect and thoroughly prepared before presenting.",
+            "moderate": "This partially aligns with your moderate conscientiousness. You value preparation but won't necessarily obsess over every detail.",
+            "low": "With lower conscientiousness, you might prefer a more spontaneous approach rather than extensive preparation and perfection."
+          }
+        }
+      ]
+    },
+    {
+      "id": "scenario_05",
+      "situation": "Your company is implementing a new software system that will change how you do your daily work.",
+      "responses": [
+        {
+          "label": "A) See it as an opportunity to improve efficiency and take the lead on adoption",
+          "description": "Embrace change as a challenge and opportunity",
+          "alignedTrait": "dominance",
+          "feedback": {
+            "high": "This fits your high dominance! You see change as opportunity and naturally take charge during transitions.",
+            "moderate": "This somewhat aligns with your moderate dominance. You can embrace change while also acknowledging some challenges.",
+            "low": "With lower dominance, you might be less eager to lead the charge and prefer to follow established processes during transitions."
+          }
+        },
+        {
+          "label": "B) Focus on helping teammates learn and stay positive about the change",
+          "description": "Support others through the transition",
+          "alignedTrait": "influence",
+          "feedback": {
+            "high": "Perfect for your high influence! You naturally support others through change and maintain positive team morale.",
+            "moderate": "This fits your moderate influence. You can support others while also managing your own transition needs.",
+            "low": "With lower influence, you might prefer to focus on your own adaptation rather than supporting and motivating others."
+          }
+        },
+        {
+          "label": "C) Feel anxious and wish things could stay as they are",
+          "description": "Resist change and prefer stability",
+          "alignedTrait": "steadiness",
+          "feedback": {
+            "high": "This aligns with your high steadiness! You naturally resist change and prefer the comfort of familiar systems and processes.",
+            "moderate": "This somewhat fits your moderate steadiness. You might feel some resistance but can adapt with proper support.",
+            "low": "With lower steadiness, you likely welcome change and variety, so resistance to new systems is less common for you."
+          }
+        },
+        {
+          "label": "D) Want to thoroughly understand all features before using it",
+          "description": "Analyze and master the system systematically",
+          "alignedTrait": "conscientiousness",
+          "feedback": {
+            "high": "Great fit for your high conscientiousness! You want to fully understand systems before using them to ensure you're doing it correctly.",
+            "moderate": "This fits your moderate conscientiousness. You appreciate understanding systems but can also learn as you go.",
+            "low": "With lower conscientiousness, you might prefer to dive in and learn through experimentation rather than systematic study."
+          }
+        }
+      ]
+    },
+    {
+      "id": "scenario_06",
+      "situation": "You're working on a group project and notice the quality isn't up to your standards.",
+      "responses": [
+        {
+          "label": "A) Take control and push the team to raise their performance",
+          "description": "Assert leadership to drive better results",
+          "alignedTrait": "dominance",
+          "feedback": {
+            "high": "This matches your high dominance! You naturally take charge when results aren't meeting expectations.",
+            "moderate": "This somewhat aligns with your moderate dominance. You can take charge but might also prefer a more collaborative approach.",
+            "low": "With lower dominance, you might feel uncomfortable taking control and prefer to raise concerns more diplomatically."
+          }
+        },
+        {
+          "label": "B) Motivate the team with positivity while gently suggesting improvements",
+          "description": "Use encouragement to drive change",
+          "alignedTrait": "influence",
+          "feedback": {
+            "high": "Perfect for your high influence! You use positive motivation and encouragement to inspire better work without creating conflict.",
+            "moderate": "This fits your moderate influence. You can encourage others while also being direct when needed.",
+            "low": "With lower influence, you might prefer more direct, task-focused feedback rather than motivational encouragement."
+          }
+        },
+        {
+          "label": "C) Continue supporting the team without making waves",
+          "description": "Avoid conflict and maintain harmony",
+          "alignedTrait": "steadiness",
+          "feedback": {
+            "high": "This aligns with your high steadiness! You prioritize team harmony and may avoid confrontation even when quality suffers.",
+            "moderate": "This somewhat fits your moderate steadiness. You value harmony but can also speak up when quality is at stake.",
+            "low": "With lower steadiness, you're likely more comfortable addressing quality issues directly rather than avoiding conflict."
+          }
+        },
+        {
+          "label": "D) Document specific quality issues and present a plan to fix them",
+          "description": "Use systematic analysis to address quality",
+          "alignedTrait": "conscientiousness",
+          "feedback": {
+            "high": "Great fit for your high conscientiousness! You naturally identify quality issues systematically and create detailed improvement plans.",
+            "moderate": "This fits your moderate conscientiousness. You care about quality but might also balance perfection with pragmatism.",
+            "low": "With lower conscientiousness, you might prefer quick, general feedback rather than detailed documentation of quality issues."
+          }
+        }
+      ]
+    },
+    {
+      "id": "scenario_07",
+      "situation": "You have free time at work with no urgent tasks. What do you do?",
+      "responses": [
+        {
+          "label": "A) Find a new challenge or propose a new project to tackle",
+          "description": "Seek opportunities and take initiative",
+          "alignedTrait": "dominance",
+          "feedback": {
+            "high": "This fits your high dominance! You're always looking for new challenges and opportunities to make an impact.",
+            "moderate": "This somewhat aligns with your moderate dominance. You can take initiative but might also appreciate some downtime.",
+            "low": "With lower dominance, you might prefer to wait for assignments rather than constantly seeking new challenges."
+          }
+        },
+        {
+          "label": "B) Check in with colleagues and see if anyone needs help",
+          "description": "Connect with others and offer support",
+          "alignedTrait": "influence",
+          "feedback": {
+            "high": "Perfect for your high influence! You naturally use free time to build relationships and support teammates.",
+            "moderate": "This fits your moderate influence. You enjoy helping others but also value some independent work time.",
+            "low": "With lower influence, you might prefer to focus on your own tasks or professional development rather than socializing."
+          }
+        },
+        {
+          "label": "C) Catch up on routine tasks and organize your workspace",
+          "description": "Create order and stability",
+          "alignedTrait": "steadiness",
+          "feedback": {
+            "high": "This aligns with your high steadiness! You appreciate using free time to create organization and handle routine maintenance.",
+            "moderate": "This fits your moderate steadiness. You can handle routine tasks but might also seek variety occasionally.",
+            "low": "With lower steadiness, you might find routine tasks boring and prefer to pursue something more exciting or varied."
+          }
+        },
+        {
+          "label": "D) Deep dive into learning something new or improving processes",
+          "description": "Pursue detailed knowledge and improvement",
+          "alignedTrait": "conscientiousness",
+          "feedback": {
+            "high": "Great fit for your high conscientiousness! You use free time to deepen expertise and perfect processes systematically.",
+            "moderate": "This fits your moderate conscientiousness. You value learning and improvement but in moderation.",
+            "low": "With lower conscientiousness, you might prefer more spontaneous activities rather than structured learning and process improvement."
+          }
+        }
+      ]
+    }
+  ]
+}

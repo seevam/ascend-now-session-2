@@ -1,0 +1,317 @@
+{
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "disc_q01",
+      "scenario": "When working on a team project, you typically...",
+      "options": [
+        {
+          "label": "A) Take charge and set the direction",
+          "description": "You naturally step into leadership and drive results",
+          "weights": { "dominance": 3, "influence": 0, "steadiness": 0, "conscientiousness": 0 }
+        },
+        {
+          "label": "B) Build relationships and motivate team members",
+          "description": "You focus on team morale and collaboration",
+          "weights": { "dominance": 0, "influence": 3, "steadiness": 1, "conscientiousness": 0 }
+        },
+        {
+          "label": "C) Provide support and ensure everyone is comfortable",
+          "description": "You create a harmonious, stable team environment",
+          "weights": { "dominance": 0, "influence": 1, "steadiness": 3, "conscientiousness": 0 }
+        },
+        {
+          "label": "D) Focus on quality and ensure everything is done correctly",
+          "description": "You emphasize accuracy, standards, and thoroughness",
+          "weights": { "dominance": 0, "influence": 0, "steadiness": 0, "conscientiousness": 3 }
+        }
+      ]
+    },
+    {
+      "id": "disc_q02",
+      "scenario": "When facing a tight deadline, you...",
+      "options": [
+        {
+          "label": "A) Push hard and make quick decisions to get it done",
+          "description": "You thrive under pressure and act decisively",
+          "weights": { "dominance": 3, "influence": 0, "steadiness": 0, "conscientiousness": 0 }
+        },
+        {
+          "label": "B) Rally the team and keep everyone energized",
+          "description": "You motivate others and maintain positive energy",
+          "weights": { "dominance": 1, "influence": 3, "steadiness": 0, "conscientiousness": 0 }
+        },
+        {
+          "label": "C) Stay calm and work steadily through the tasks",
+          "description": "You maintain composure and work systematically",
+          "weights": { "dominance": 0, "influence": 0, "steadiness": 3, "conscientiousness": 1 }
+        },
+        {
+          "label": "D) Double-check everything to avoid mistakes",
+          "description": "You prioritize accuracy even under time pressure",
+          "weights": { "dominance": 0, "influence": 0, "steadiness": 0, "conscientiousness": 3 }
+        }
+      ]
+    },
+    {
+      "id": "disc_q03",
+      "scenario": "In a meeting where opinions differ, you tend to...",
+      "options": [
+        {
+          "label": "A) Argue your point strongly and push for your solution",
+          "description": "You're direct and assertive in expressing your views",
+          "weights": { "dominance": 3, "influence": 0, "steadiness": 0, "conscientiousness": 0 }
+        },
+        {
+          "label": "B) Try to find common ground and build consensus",
+          "description": "You focus on relationships and harmony",
+          "weights": { "dominance": 0, "influence": 3, "steadiness": 1, "conscientiousness": 0 }
+        },
+        {
+          "label": "C) Listen carefully and support the group decision",
+          "description": "You avoid conflict and prefer cooperation",
+          "weights": { "dominance": 0, "influence": 0, "steadiness": 3, "conscientiousness": 0 }
+        },
+        {
+          "label": "D) Present data and facts to support the best logical choice",
+          "description": "You rely on analysis and objective information",
+          "weights": { "dominance": 0, "influence": 0, "steadiness": 0, "conscientiousness": 3 }
+        }
+      ]
+    },
+    {
+      "id": "disc_q04",
+      "scenario": "Your ideal work environment is...",
+      "options": [
+        {
+          "label": "A) Fast-paced with challenging goals and autonomy",
+          "description": "You want control and the ability to make quick decisions",
+          "weights": { "dominance": 3, "influence": 0, "steadiness": 0, "conscientiousness": 0 }
+        },
+        {
+          "label": "B) Collaborative with lots of interaction and social activity",
+          "description": "You thrive on teamwork and people connections",
+          "weights": { "dominance": 0, "influence": 3, "steadiness": 0, "conscientiousness": 0 }
+        },
+        {
+          "label": "C) Stable and predictable with clear expectations",
+          "description": "You value consistency and supportive relationships",
+          "weights": { "dominance": 0, "influence": 0, "steadiness": 3, "conscientiousness": 1 }
+        },
+        {
+          "label": "D) Structured with high standards and attention to detail",
+          "description": "You appreciate organization and quality focus",
+          "weights": { "dominance": 0, "influence": 0, "steadiness": 1, "conscientiousness": 3 }
+        }
+      ]
+    },
+    {
+      "id": "disc_q05",
+      "scenario": "When learning something new, you prefer to...",
+      "options": [
+        {
+          "label": "A) Jump in and figure it out through trial and error",
+          "description": "You learn by doing and aren't afraid to make mistakes",
+          "weights": { "dominance": 3, "influence": 0, "steadiness": 0, "conscientiousness": 0 }
+        },
+        {
+          "label": "B) Discuss it with others and learn through conversation",
+          "description": "You benefit from social learning and collaboration",
+          "weights": { "dominance": 0, "influence": 3, "steadiness": 0, "conscientiousness": 0 }
+        },
+        {
+          "label": "C) Take your time and practice until you feel comfortable",
+          "description": "You value patience and gradual mastery",
+          "weights": { "dominance": 0, "influence": 0, "steadiness": 3, "conscientiousness": 1 }
+        },
+        {
+          "label": "D) Study the materials thoroughly and follow instructions carefully",
+          "description": "You prefer systematic, detailed learning",
+          "weights": { "dominance": 0, "influence": 0, "steadiness": 0, "conscientiousness": 3 }
+        }
+      ]
+    },
+    {
+      "id": "disc_q06",
+      "scenario": "When making decisions, you...",
+      "options": [
+        {
+          "label": "A) Decide quickly based on your gut instinct",
+          "description": "You trust your judgment and act fast",
+          "weights": { "dominance": 3, "influence": 0, "steadiness": 0, "conscientiousness": 0 }
+        },
+        {
+          "label": "B) Consider how it will affect other people",
+          "description": "You prioritize relationships and team impact",
+          "weights": { "dominance": 0, "influence": 3, "steadiness": 1, "conscientiousness": 0 }
+        },
+        {
+          "label": "C) Take time to think it through and seek input",
+          "description": "You value careful consideration and collaboration",
+          "weights": { "dominance": 0, "influence": 1, "steadiness": 3, "conscientiousness": 0 }
+        },
+        {
+          "label": "D) Analyze all the data and evaluate every option",
+          "description": "You make decisions based on thorough analysis",
+          "weights": { "dominance": 0, "influence": 0, "steadiness": 0, "conscientiousness": 3 }
+        }
+      ]
+    },
+    {
+      "id": "disc_q07",
+      "scenario": "Your communication style is best described as...",
+      "options": [
+        {
+          "label": "A) Direct and to the point",
+          "description": "You value efficiency and clear, brief communication",
+          "weights": { "dominance": 3, "influence": 0, "steadiness": 0, "conscientiousness": 0 }
+        },
+        {
+          "label": "B) Warm and expressive",
+          "description": "You communicate with enthusiasm and emotion",
+          "weights": { "dominance": 0, "influence": 3, "steadiness": 0, "conscientiousness": 0 }
+        },
+        {
+          "label": "C) Patient and supportive",
+          "description": "You listen well and communicate calmly",
+          "weights": { "dominance": 0, "influence": 0, "steadiness": 3, "conscientiousness": 0 }
+        },
+        {
+          "label": "D) Precise and detailed",
+          "description": "You communicate with accuracy and formality",
+          "weights": { "dominance": 0, "influence": 0, "steadiness": 0, "conscientiousness": 3 }
+        }
+      ]
+    },
+    {
+      "id": "disc_q08",
+      "scenario": "When facing change at work, you...",
+      "options": [
+        {
+          "label": "A) Embrace it and see it as an opportunity",
+          "description": "You're excited by new challenges and possibilities",
+          "weights": { "dominance": 3, "influence": 1, "steadiness": 0, "conscientiousness": 0 }
+        },
+        {
+          "label": "B) Focus on helping others adjust positively",
+          "description": "You support teammates through the transition",
+          "weights": { "dominance": 0, "influence": 3, "steadiness": 1, "conscientiousness": 0 }
+        },
+        {
+          "label": "C) Need time to adjust and prefer gradual transitions",
+          "description": "You find change challenging and need support",
+          "weights": { "dominance": 0, "influence": 0, "steadiness": 3, "conscientiousness": 0 }
+        },
+        {
+          "label": "D) Want to understand all the details and implications",
+          "description": "You need thorough information before accepting change",
+          "weights": { "dominance": 0, "influence": 0, "steadiness": 0, "conscientiousness": 3 }
+        }
+      ]
+    },
+    {
+      "id": "disc_q09",
+      "scenario": "Your biggest strength at work is...",
+      "options": [
+        {
+          "label": "A) Getting results and driving progress",
+          "description": "You make things happen and achieve goals",
+          "weights": { "dominance": 3, "influence": 0, "steadiness": 0, "conscientiousness": 0 }
+        },
+        {
+          "label": "B) Building relationships and motivating others",
+          "description": "You create positive team dynamics and inspire people",
+          "weights": { "dominance": 0, "influence": 3, "steadiness": 0, "conscientiousness": 0 }
+        },
+        {
+          "label": "C) Being reliable and maintaining stability",
+          "description": "You're dependable and create consistent results",
+          "weights": { "dominance": 0, "influence": 0, "steadiness": 3, "conscientiousness": 0 }
+        },
+        {
+          "label": "D) Ensuring quality and accuracy",
+          "description": "You maintain high standards and catch errors",
+          "weights": { "dominance": 0, "influence": 0, "steadiness": 0, "conscientiousness": 3 }
+        }
+      ]
+    },
+    {
+      "id": "disc_q10",
+      "scenario": "When working independently, you...",
+      "options": [
+        {
+          "label": "A) Set ambitious goals and work intensely to achieve them",
+          "description": "You're self-driven and highly motivated",
+          "weights": { "dominance": 3, "influence": 0, "steadiness": 0, "conscientiousness": 0 }
+        },
+        {
+          "label": "B) Miss the social interaction and prefer teamwork",
+          "description": "You're energized by others and find solo work draining",
+          "weights": { "dominance": 0, "influence": 3, "steadiness": 0, "conscientiousness": 0 }
+        },
+        {
+          "label": "C) Appreciate the calm and work at a steady pace",
+          "description": "You value the predictability of independent work",
+          "weights": { "dominance": 0, "influence": 0, "steadiness": 3, "conscientiousness": 1 }
+        },
+        {
+          "label": "D) Focus deeply on details and quality",
+          "description": "You excel when you can concentrate without interruption",
+          "weights": { "dominance": 0, "influence": 0, "steadiness": 1, "conscientiousness": 3 }
+        }
+      ]
+    },
+    {
+      "id": "disc_q11",
+      "scenario": "When receiving feedback, you prefer it to be...",
+      "options": [
+        {
+          "label": "A) Direct and focused on results",
+          "description": "You want clear, actionable input without sugar-coating",
+          "weights": { "dominance": 3, "influence": 0, "steadiness": 0, "conscientiousness": 0 }
+        },
+        {
+          "label": "B) Positive and encouraging",
+          "description": "You appreciate recognition and supportive delivery",
+          "weights": { "dominance": 0, "influence": 3, "steadiness": 0, "conscientiousness": 0 }
+        },
+        {
+          "label": "C) Gentle and supportive",
+          "description": "You need feedback delivered with care and patience",
+          "weights": { "dominance": 0, "influence": 1, "steadiness": 3, "conscientiousness": 0 }
+        },
+        {
+          "label": "D) Specific and detailed",
+          "description": "You want precise information and concrete examples",
+          "weights": { "dominance": 0, "influence": 0, "steadiness": 0, "conscientiousness": 3 }
+        }
+      ]
+    },
+    {
+      "id": "disc_q12",
+      "scenario": "In your free time, you're most likely to...",
+      "options": [
+        {
+          "label": "A) Pursue competitive activities or challenging hobbies",
+          "description": "You seek excitement and achievement",
+          "weights": { "dominance": 3, "influence": 0, "steadiness": 0, "conscientiousness": 0 }
+        },
+        {
+          "label": "B) Socialize with friends and meet new people",
+          "description": "You're energized by social activities",
+          "weights": { "dominance": 0, "influence": 3, "steadiness": 0, "conscientiousness": 0 }
+        },
+        {
+          "label": "C) Engage in relaxing, routine activities",
+          "description": "You recharge through calm, familiar pursuits",
+          "weights": { "dominance": 0, "influence": 0, "steadiness": 3, "conscientiousness": 0 }
+        },
+        {
+          "label": "D) Work on detailed projects or organize things",
+          "description": "You enjoy activities requiring focus and precision",
+          "weights": { "dominance": 0, "influence": 0, "steadiness": 0, "conscientiousness": 3 }
+        }
+      ]
+    }
+  ]
+}

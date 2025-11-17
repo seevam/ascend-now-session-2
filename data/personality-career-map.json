@@ -1,0 +1,703 @@
+{
+  "version": "1.0",
+  "careerCriteria": {
+    "ux_designer": {
+      "careerTitle": "UX/UI Designer",
+      "cluster": "arts_av_communication",
+      "discTraits": {
+        "primary": ["influence", "conscientiousness"],
+        "secondary": ["dominance"],
+        "avoid": []
+      },
+      "workEnvironment": {
+        "pace": "moderate",
+        "structure": "moderate",
+        "socialLevel": "moderate",
+        "autonomy": "high"
+      },
+      "keyTraits": [
+        "Creative problem-solver",
+        "Empathetic (understands user needs)",
+        "Detail-oriented",
+        "Collaborative",
+        "Analytical thinking"
+      ],
+      "reasoning": {
+        "high_influence": "Your influence trait helps you understand and advocate for users, communicate design decisions, and collaborate with stakeholders.",
+        "high_conscientiousness": "Your conscientiousness ensures attention to detail in design systems, consistency, and thorough user research.",
+        "high_dominance": "Your dominance helps you lead design initiatives and make decisive choices in ambiguous situations.",
+        "low_steadiness": "If you have low steadiness, the variety and change in UX design keeps you engaged."
+      },
+      "considerations": {
+        "high_dominance_low_influence": "High dominance without influence may struggle with the collaborative, user-empathy aspects.",
+        "high_steadiness_low_conscientiousness": "High steadiness without conscientiousness may struggle with rapid iteration and detailed specs."
+      }
+    },
+    "software_engineer": {
+      "careerTitle": "Software Engineer",
+      "cluster": "information_technology",
+      "discTraits": {
+        "primary": ["conscientiousness"],
+        "secondary": ["dominance", "steadiness"],
+        "avoid": []
+      },
+      "workEnvironment": {
+        "pace": "moderate",
+        "structure": "moderate",
+        "socialLevel": "low",
+        "autonomy": "high"
+      },
+      "keyTraits": [
+        "Logical thinker",
+        "Problem-solver",
+        "Detail-oriented",
+        "Patient with complex problems",
+        "Continuous learner"
+      ],
+      "reasoning": {
+        "high_conscientiousness": "Your conscientiousness ensures code quality, thorough testing, and systematic problem-solving.",
+        "high_dominance": "Your dominance helps you tackle challenging problems and take ownership of projects.",
+        "high_steadiness": "Your steadiness provides patience for debugging and maintaining stable systems.",
+        "low_influence": "If you have low influence, you'll appreciate the more independent, less socially-demanding nature of coding."
+      },
+      "considerations": {
+        "high_influence_low_conscientiousness": "High influence without conscientiousness may struggle with the detail-oriented, solitary aspects of coding.",
+        "low_conscientiousness": "Low conscientiousness may struggle with debugging, testing, and maintaining code quality."
+      }
+    },
+    "marketing_manager": {
+      "careerTitle": "Marketing Manager",
+      "cluster": "marketing",
+      "discTraits": {
+        "primary": ["influence", "dominance"],
+        "secondary": ["conscientiousness"],
+        "avoid": []
+      },
+      "workEnvironment": {
+        "pace": "fast",
+        "structure": "moderate",
+        "socialLevel": "high",
+        "autonomy": "high"
+      },
+      "keyTraits": [
+        "Persuasive communicator",
+        "Creative strategist",
+        "Data-driven decision maker",
+        "Team leader",
+        "Brand storyteller"
+      ],
+      "reasoning": {
+        "high_influence": "Your influence trait is perfect for building relationships, persuading audiences, and creating compelling brand stories.",
+        "high_dominance": "Your dominance drives campaign execution, quick decision-making, and results focus.",
+        "high_conscientiousness": "Your conscientiousness helps with data analysis, campaign tracking, and systematic testing.",
+        "low_steadiness": "If you have low steadiness, you'll thrive in the fast-paced, ever-changing marketing landscape."
+      },
+      "considerations": {
+        "low_influence": "Low influence may struggle with the highly social, persuasive nature of marketing.",
+        "high_steadiness": "High steadiness may find the rapid pace and constant change challenging."
+      }
+    },
+    "nurse": {
+      "careerTitle": "Nurse",
+      "cluster": "health_science",
+      "discTraits": {
+        "primary": ["steadiness", "influence"],
+        "secondary": ["conscientiousness"],
+        "avoid": []
+      },
+      "workEnvironment": {
+        "pace": "fast",
+        "structure": "high",
+        "socialLevel": "high",
+        "autonomy": "moderate"
+      },
+      "keyTraits": [
+        "Compassionate",
+        "Patient-focused",
+        "Detail-oriented",
+        "Calm under pressure",
+        "Team player"
+      ],
+      "reasoning": {
+        "high_steadiness": "Your steadiness provides the calm, patient, and supportive nature essential for patient care.",
+        "high_influence": "Your influence helps you communicate effectively with patients and build trusting relationships.",
+        "high_conscientiousness": "Your conscientiousness ensures attention to medical protocols, dosages, and patient safety.",
+        "low_dominance": "Lower dominance may help you work collaboratively within healthcare teams without needing to take charge."
+      },
+      "considerations": {
+        "high_dominance": "High dominance may struggle with following strict protocols and working within hierarchical healthcare systems.",
+        "low_steadiness": "Low steadiness may find the repetitive nature of nursing procedures less engaging."
+      }
+    },
+    "accountant": {
+      "careerTitle": "Accountant",
+      "cluster": "finance",
+      "discTraits": {
+        "primary": ["conscientiousness"],
+        "secondary": ["steadiness"],
+        "avoid": []
+      },
+      "workEnvironment": {
+        "pace": "steady",
+        "structure": "high",
+        "socialLevel": "low",
+        "autonomy": "moderate"
+      },
+      "keyTraits": [
+        "Detail-oriented",
+        "Analytical",
+        "Organized",
+        "Ethical",
+        "Methodical"
+      ],
+      "reasoning": {
+        "high_conscientiousness": "Your conscientiousness ensures accuracy, attention to detail, and thoroughness with financial data.",
+        "high_steadiness": "Your steadiness provides patience for repetitive tasks and comfort with routine work.",
+        "low_influence": "Lower influence means you're comfortable with independent, task-focused work rather than client-facing roles.",
+        "low_dominance": "Lower dominance helps you follow accounting standards and regulations without pushing boundaries."
+      },
+      "considerations": {
+        "low_conscientiousness": "Low conscientiousness will struggle significantly with the precision and detail required in accounting.",
+        "low_steadiness": "Low steadiness may find routine accounting work too repetitive and slow-paced."
+      }
+    },
+    "teacher": {
+      "careerTitle": "Teacher",
+      "cluster": "education_training",
+      "discTraits": {
+        "primary": ["influence", "steadiness"],
+        "secondary": ["conscientiousness"],
+        "avoid": []
+      },
+      "workEnvironment": {
+        "pace": "moderate",
+        "structure": "high",
+        "socialLevel": "high",
+        "autonomy": "moderate"
+      },
+      "keyTraits": [
+        "Patient",
+        "Communicative",
+        "Organized",
+        "Empathetic",
+        "Adaptable"
+      ],
+      "reasoning": {
+        "high_influence": "Your influence helps you engage students, communicate effectively, and create a positive classroom environment.",
+        "high_steadiness": "Your steadiness provides patience, consistency, and the calm demeanor needed for classroom management.",
+        "high_conscientiousness": "Your conscientiousness ensures thorough lesson planning, grading accuracy, and meeting educational standards.",
+        "low_dominance": "Lower dominance may help you be more patient and less authoritarian with students."
+      },
+      "considerations": {
+        "low_influence": "Low influence may struggle with the highly social nature of teaching and student engagement.",
+        "low_steadiness": "Low steadiness may find the repetitive nature of curriculum delivery challenging."
+      }
+    },
+    "project_manager": {
+      "careerTitle": "Project Manager",
+      "cluster": "business_management",
+      "discTraits": {
+        "primary": ["dominance", "conscientiousness"],
+        "secondary": ["influence"],
+        "avoid": []
+      },
+      "workEnvironment": {
+        "pace": "fast",
+        "structure": "high",
+        "socialLevel": "high",
+        "autonomy": "high"
+      },
+      "keyTraits": [
+        "Organized",
+        "Leadership",
+        "Communication skills",
+        "Problem-solver",
+        "Detail-oriented"
+      ],
+      "reasoning": {
+        "high_dominance": "Your dominance helps you take charge, make decisions, and drive projects to completion.",
+        "high_conscientiousness": "Your conscientiousness ensures attention to schedules, budgets, and quality standards.",
+        "high_influence": "Your influence helps you motivate teams, manage stakeholders, and build consensus.",
+        "low_steadiness": "Lower steadiness helps you adapt quickly to changing project requirements."
+      },
+      "considerations": {
+        "low_dominance": "Low dominance may struggle with the leadership and decision-making demands of project management.",
+        "high_steadiness": "High steadiness may find the fast pace and constant change of project management stressful."
+      }
+    },
+    "graphic_designer": {
+      "careerTitle": "Graphic Designer",
+      "cluster": "arts_av_communication",
+      "discTraits": {
+        "primary": ["conscientiousness", "influence"],
+        "secondary": [],
+        "avoid": []
+      },
+      "workEnvironment": {
+        "pace": "moderate",
+        "structure": "moderate",
+        "socialLevel": "moderate",
+        "autonomy": "high"
+      },
+      "keyTraits": [
+        "Creative",
+        "Detail-oriented",
+        "Visual thinker",
+        "Client-focused",
+        "Technical skills"
+      ],
+      "reasoning": {
+        "high_conscientiousness": "Your conscientiousness ensures attention to design details, consistency, and quality output.",
+        "high_influence": "Your influence helps you understand client needs, communicate design choices, and collaborate effectively.",
+        "low_dominance": "Lower dominance may help you be more receptive to client feedback and revisions.",
+        "low_steadiness": "Lower steadiness means you enjoy the variety in projects and clients."
+      },
+      "considerations": {
+        "low_conscientiousness": "Low conscientiousness may struggle with the precision and attention to detail required in design.",
+        "high_steadiness": "High steadiness may find frequent project changes and client revisions stressful."
+      }
+    },
+    "entrepreneur": {
+      "careerTitle": "Entrepreneur",
+      "cluster": "business_management",
+      "discTraits": {
+        "primary": ["dominance"],
+        "secondary": ["influence"],
+        "avoid": ["steadiness"]
+      },
+      "workEnvironment": {
+        "pace": "fast",
+        "structure": "low",
+        "socialLevel": "high",
+        "autonomy": "high"
+      },
+      "keyTraits": [
+        "Risk-taker",
+        "Visionary",
+        "Resilient",
+        "Self-motivated",
+        "Adaptable"
+      ],
+      "reasoning": {
+        "high_dominance": "Your dominance drives the initiative, risk-taking, and decisiveness essential for entrepreneurship.",
+        "high_influence": "Your influence helps with networking, sales, team building, and investor relations.",
+        "low_steadiness": "Low steadiness means you thrive in the uncertainty and rapid change of startups.",
+        "low_conscientiousness": "Lower conscientiousness may help you move fast and iterate rather than over-planning."
+      },
+      "considerations": {
+        "high_steadiness": "High steadiness will struggle significantly with the instability and uncertainty of entrepreneurship.",
+        "low_dominance": "Low dominance may struggle with the assertiveness and risk-taking required to start a business."
+      }
+    },
+    "data_analyst": {
+      "careerTitle": "Data Analyst",
+      "cluster": "information_technology",
+      "discTraits": {
+        "primary": ["conscientiousness"],
+        "secondary": ["steadiness"],
+        "avoid": []
+      },
+      "workEnvironment": {
+        "pace": "moderate",
+        "structure": "moderate",
+        "socialLevel": "low",
+        "autonomy": "high"
+      },
+      "keyTraits": [
+        "Analytical",
+        "Detail-oriented",
+        "Logical thinker",
+        "Problem-solver",
+        "Patient"
+      ],
+      "reasoning": {
+        "high_conscientiousness": "Your conscientiousness ensures accuracy in data analysis, attention to patterns, and thorough reporting.",
+        "high_steadiness": "Your steadiness provides patience for working with large datasets and repetitive analysis tasks.",
+        "low_influence": "Lower influence means you're comfortable with independent, task-focused work rather than presentations.",
+        "low_dominance": "Lower dominance helps you focus on objective analysis rather than pushing personal agendas."
+      },
+      "considerations": {
+        "low_conscientiousness": "Low conscientiousness will struggle with the precision and detail required in data analysis.",
+        "high_influence": "High influence may find the independent, less social nature of data analysis isolating."
+      }
+    },
+    "social_worker": {
+      "careerTitle": "Social Worker",
+      "cluster": "human_services",
+      "discTraits": {
+        "primary": ["steadiness", "influence"],
+        "secondary": [],
+        "avoid": []
+      },
+      "workEnvironment": {
+        "pace": "moderate",
+        "structure": "moderate",
+        "socialLevel": "high",
+        "autonomy": "moderate"
+      },
+      "keyTraits": [
+        "Empathetic",
+        "Patient",
+        "Resilient",
+        "Good listener",
+        "Advocate"
+      ],
+      "reasoning": {
+        "high_steadiness": "Your steadiness provides the patience, reliability, and calm presence essential for supporting vulnerable populations.",
+        "high_influence": "Your influence helps you build relationships, advocate for clients, and work with diverse stakeholders.",
+        "low_dominance": "Lower dominance helps you empower clients rather than directing them.",
+        "high_conscientiousness": "Higher conscientiousness helps with case documentation and following social work protocols."
+      },
+      "considerations": {
+        "low_steadiness": "Low steadiness may struggle with the emotional demands and slow progress in social work.",
+        "high_dominance": "High dominance may need to balance assertiveness with client empowerment."
+      }
+    },
+    "mechanical_engineer": {
+      "careerTitle": "Mechanical Engineer",
+      "cluster": "stem",
+      "discTraits": {
+        "primary": ["conscientiousness"],
+        "secondary": ["steadiness", "dominance"],
+        "avoid": []
+      },
+      "workEnvironment": {
+        "pace": "moderate",
+        "structure": "high",
+        "socialLevel": "moderate",
+        "autonomy": "moderate"
+      },
+      "keyTraits": [
+        "Analytical",
+        "Problem-solver",
+        "Detail-oriented",
+        "Mathematical",
+        "Technical"
+      ],
+      "reasoning": {
+        "high_conscientiousness": "Your conscientiousness ensures precision in design, attention to safety standards, and thorough testing.",
+        "high_steadiness": "Your steadiness provides patience for long-term projects and iterative design processes.",
+        "high_dominance": "Your dominance helps you lead engineering projects and make decisive technical choices.",
+        "low_influence": "Lower influence means you're comfortable with technical work over client-facing roles."
+      },
+      "considerations": {
+        "low_conscientiousness": "Low conscientiousness will struggle with the precision and safety requirements of engineering.",
+        "high_influence_low_conscientiousness": "High influence without technical detail orientation may struggle in pure engineering roles."
+      }
+    },
+    "hr_specialist": {
+      "careerTitle": "HR Specialist",
+      "cluster": "business_management",
+      "discTraits": {
+        "primary": ["influence", "steadiness"],
+        "secondary": ["conscientiousness"],
+        "avoid": []
+      },
+      "workEnvironment": {
+        "pace": "moderate",
+        "structure": "high",
+        "socialLevel": "high",
+        "autonomy": "moderate"
+      },
+      "keyTraits": [
+        "People-oriented",
+        "Organized",
+        "Diplomatic",
+        "Good listener",
+        "Detail-oriented"
+      ],
+      "reasoning": {
+        "high_influence": "Your influence helps you build relationships, communicate policies, and support employee engagement.",
+        "high_steadiness": "Your steadiness provides the patience, reliability, and supportive nature essential for HR work.",
+        "high_conscientiousness": "Your conscientiousness ensures attention to HR compliance, documentation, and fair processes.",
+        "low_dominance": "Lower dominance helps you support rather than direct employees."
+      },
+      "considerations": {
+        "low_influence": "Low influence may struggle with the highly social and people-focused nature of HR.",
+        "high_dominance_low_steadiness": "High dominance without patience may struggle with the supportive nature of HR work."
+      }
+    },
+    "sales_manager": {
+      "careerTitle": "Sales Manager",
+      "cluster": "marketing",
+      "discTraits": {
+        "primary": ["dominance", "influence"],
+        "secondary": [],
+        "avoid": []
+      },
+      "workEnvironment": {
+        "pace": "fast",
+        "structure": "low",
+        "socialLevel": "high",
+        "autonomy": "high"
+      },
+      "keyTraits": [
+        "Persuasive",
+        "Goal-oriented",
+        "Resilient",
+        "Competitive",
+        "People skills"
+      ],
+      "reasoning": {
+        "high_dominance": "Your dominance drives results focus, competitive nature, and leadership of sales teams.",
+        "high_influence": "Your influence helps you persuade clients, build relationships, and motivate sales teams.",
+        "low_steadiness": "Lower steadiness means you thrive in the variable, commission-based nature of sales.",
+        "low_conscientiousness": "Lower conscientiousness may help you focus on relationships over administrative details."
+      },
+      "considerations": {
+        "low_dominance": "Low dominance may struggle with the competitive, results-driven nature of sales.",
+        "high_steadiness": "High steadiness may find the unpredictability and rejection in sales stressful."
+      }
+    },
+    "librarian": {
+      "careerTitle": "Librarian",
+      "cluster": "education_training",
+      "discTraits": {
+        "primary": ["conscientiousness", "steadiness"],
+        "secondary": [],
+        "avoid": []
+      },
+      "workEnvironment": {
+        "pace": "steady",
+        "structure": "high",
+        "socialLevel": "low",
+        "autonomy": "moderate"
+      },
+      "keyTraits": [
+        "Organized",
+        "Detail-oriented",
+        "Patient",
+        "Knowledge-focused",
+        "Helpful"
+      ],
+      "reasoning": {
+        "high_conscientiousness": "Your conscientiousness ensures meticulous organization, cataloging accuracy, and attention to detail.",
+        "high_steadiness": "Your steadiness provides patience, reliability, and comfort with routine library operations.",
+        "low_influence": "Lower influence means you're comfortable with quieter, less socially demanding work.",
+        "low_dominance": "Lower dominance helps you support patrons rather than lead initiatives."
+      },
+      "considerations": {
+        "low_conscientiousness": "Low conscientiousness will struggle with the organizational precision required in library science.",
+        "low_steadiness": "Low steadiness may find routine library work too repetitive."
+      }
+    },
+    "event_planner": {
+      "careerTitle": "Event Planner",
+      "cluster": "hospitality_tourism",
+      "discTraits": {
+        "primary": ["influence", "dominance"],
+        "secondary": ["conscientiousness"],
+        "avoid": []
+      },
+      "workEnvironment": {
+        "pace": "fast",
+        "structure": "moderate",
+        "socialLevel": "high",
+        "autonomy": "high"
+      },
+      "keyTraits": [
+        "Organized",
+        "Creative",
+        "People skills",
+        "Multitasker",
+        "Problem-solver"
+      ],
+      "reasoning": {
+        "high_influence": "Your influence helps you build vendor relationships, work with clients, and create engaging events.",
+        "high_dominance": "Your dominance helps you take charge of events, make quick decisions, and handle pressure.",
+        "high_conscientiousness": "Your conscientiousness ensures attention to event details, timelines, and logistics.",
+        "low_steadiness": "Lower steadiness means you thrive on the variety and excitement of different events."
+      },
+      "considerations": {
+        "low_influence": "Low influence may struggle with the highly social, client-facing nature of event planning.",
+        "high_steadiness": "High steadiness may find the variable schedules and high-pressure deadlines stressful."
+      }
+    },
+    "financial_analyst": {
+      "careerTitle": "Financial Analyst",
+      "cluster": "finance",
+      "discTraits": {
+        "primary": ["conscientiousness"],
+        "secondary": ["dominance"],
+        "avoid": []
+      },
+      "workEnvironment": {
+        "pace": "fast",
+        "structure": "high",
+        "socialLevel": "moderate",
+        "autonomy": "moderate"
+      },
+      "keyTraits": [
+        "Analytical",
+        "Detail-oriented",
+        "Quantitative skills",
+        "Strategic thinker",
+        "Communicative"
+      ],
+      "reasoning": {
+        "high_conscientiousness": "Your conscientiousness ensures accuracy in financial modeling, attention to market trends, and thorough analysis.",
+        "high_dominance": "Your dominance helps you make investment recommendations and defend your analysis confidently.",
+        "low_influence": "Lower influence means you can focus on data and analysis rather than relationship building.",
+        "high_steadiness": "Higher steadiness provides patience for detailed financial research."
+      },
+      "considerations": {
+        "low_conscientiousness": "Low conscientiousness will struggle with the precision required in financial analysis.",
+        "low_dominance": "Low dominance may struggle with making decisive investment recommendations."
+      }
+    },
+    "journalist": {
+      "careerTitle": "Journalist",
+      "cluster": "arts_av_communication",
+      "discTraits": {
+        "primary": ["dominance", "influence"],
+        "secondary": ["conscientiousness"],
+        "avoid": []
+      },
+      "workEnvironment": {
+        "pace": "fast",
+        "structure": "low",
+        "socialLevel": "high",
+        "autonomy": "high"
+      },
+      "keyTraits": [
+        "Curious",
+        "Communicative",
+        "Resilient",
+        "Ethical",
+        "Adaptable"
+      ],
+      "reasoning": {
+        "high_dominance": "Your dominance helps you pursue stories assertively, meet tight deadlines, and ask tough questions.",
+        "high_influence": "Your influence helps you build source relationships, conduct interviews, and engage audiences.",
+        "high_conscientiousness": "Your conscientiousness ensures fact-checking, accuracy, and attention to detail in reporting.",
+        "low_steadiness": "Lower steadiness means you thrive on the variety and unpredictability of news cycles."
+      },
+      "considerations": {
+        "low_dominance": "Low dominance may struggle with the assertiveness needed in investigative journalism.",
+        "high_steadiness": "High steadiness may find the irregular hours and unpredictable nature of journalism stressful."
+      }
+    },
+    "physical_therapist": {
+      "careerTitle": "Physical Therapist",
+      "cluster": "health_science",
+      "discTraits": {
+        "primary": ["steadiness", "influence"],
+        "secondary": ["conscientiousness"],
+        "avoid": []
+      },
+      "workEnvironment": {
+        "pace": "moderate",
+        "structure": "high",
+        "socialLevel": "high",
+        "autonomy": "moderate"
+      },
+      "keyTraits": [
+        "Patient",
+        "Empathetic",
+        "Motivational",
+        "Detail-oriented",
+        "Physical stamina"
+      ],
+      "reasoning": {
+        "high_steadiness": "Your steadiness provides the patience, consistency, and supportive approach essential for rehabilitation.",
+        "high_influence": "Your influence helps you motivate patients, explain treatments, and build therapeutic relationships.",
+        "high_conscientiousness": "Your conscientiousness ensures attention to treatment protocols, progress tracking, and patient safety.",
+        "low_dominance": "Lower dominance helps you support patients' progress rather than pushing them too hard."
+      },
+      "considerations": {
+        "low_steadiness": "Low steadiness may find the repetitive nature of therapy sessions less engaging.",
+        "low_influence": "Low influence may struggle with the highly interpersonal, motivational aspects of physical therapy."
+      }
+    },
+    "architect": {
+      "careerTitle": "Architect",
+      "cluster": "architecture_construction",
+      "discTraits": {
+        "primary": ["conscientiousness", "dominance"],
+        "secondary": ["influence"],
+        "avoid": []
+      },
+      "workEnvironment": {
+        "pace": "moderate",
+        "structure": "moderate",
+        "socialLevel": "moderate",
+        "autonomy": "high"
+      },
+      "keyTraits": [
+        "Creative",
+        "Technical skills",
+        "Detail-oriented",
+        "Visual thinker",
+        "Problem-solver"
+      ],
+      "reasoning": {
+        "high_conscientiousness": "Your conscientiousness ensures attention to building codes, structural details, and design precision.",
+        "high_dominance": "Your dominance helps you lead design projects and make confident architectural decisions.",
+        "high_influence": "Your influence helps you collaborate with clients, contractors, and design teams.",
+        "low_steadiness": "Lower steadiness means you enjoy the variety across different projects and design challenges."
+      },
+      "considerations": {
+        "low_conscientiousness": "Low conscientiousness will struggle with the precision and regulatory requirements of architecture.",
+        "high_steadiness_low_dominance": "High steadiness without leadership may struggle with driving design vision."
+      }
+    }
+  },
+  "generalRules": {
+    "high_D_careers": {
+      "bestFit": [
+        "Executive roles",
+        "Entrepreneurship",
+        "Sales management",
+        "Emergency response",
+        "Consulting"
+      ],
+      "challenges": [
+        "Roles requiring extreme patience",
+        "Highly routine administrative tasks",
+        "Positions with little autonomy"
+      ]
+    },
+    "high_I_careers": {
+      "bestFit": [
+        "Teaching",
+        "HR",
+        "Public Relations",
+        "Event Planning",
+        "Customer-facing roles"
+      ],
+      "challenges": [
+        "Isolated, independent work",
+        "Highly technical, detail-focused roles",
+        "Low social interaction jobs"
+      ]
+    },
+    "high_S_careers": {
+      "bestFit": [
+        "Counseling",
+        "Healthcare (nursing, therapy)",
+        "Social work",
+        "Administrative support",
+        "Customer service"
+      ],
+      "challenges": [
+        "High-pressure, deadline-driven roles",
+        "Extremely competitive environments",
+        "Rapid change and instability"
+      ]
+    },
+    "high_C_careers": {
+      "bestFit": [
+        "Engineering",
+        "Data analysis",
+        "Quality assurance",
+        "Accounting",
+        "Research"
+      ],
+      "challenges": [
+        "Highly ambiguous roles",
+        "Fast-paced, shoot-from-the-hip environments",
+        "Roles requiring quick, gut-level decisions"
+      ]
+    }
+  }
+}
